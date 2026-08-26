@@ -20,8 +20,8 @@ const Navbar = () => {
     ];
 
     const cvConfig = language === 'pt'
-        ? { file: '/pdfs/CV-PTBR.pdf', title: 'Meu Currículo (PT-BR)' }
-        : { file: '/pdfs/CV-EN.pdf', title: 'My Resume (EN)' };
+        ? { file: '/pdfs/CV-Eduardo-Correa-PT.pdf', title: 'Meu Currículo (PT-BR)' }
+        : { file: '/pdfs/CV-Eduardo-Correa-EN.pdf', title: 'My Resume (EN)' };
 
     return (
         <>
